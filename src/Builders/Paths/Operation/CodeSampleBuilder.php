@@ -84,13 +84,13 @@ class CodeSampleBuilder
 
         $languageMap = [
             'curl' => ['lang' => 'shell', 'label' => 'CURL'],
-            'php' => ['lang' => 'go', 'label' => 'PHP'],
+            'php' => ['lang' => 'php', 'label' => 'PHP'],
             'javascript' => ['lang' => 'js', 'label' => 'Javascript'],
             'python' => ['lang' => 'py', 'label' => 'Python'],
             'java' => ['lang' => 'java', 'label' => 'Java'],
             'csharp' => ['lang' => 'csharp', 'label' => 'C#'],
-            'swift' => ['lang' => 'csharp', 'label' => 'Swift'],
-            'ruby' => ['lang' => 'go', 'label' => 'Ruby'],
+            'swift' => ['lang' => 'swift', 'label' => 'Swift'],
+            'ruby' => ['lang' => 'ruby', 'label' => 'Ruby'],
             'go' => ['lang' => 'go', 'label' => 'Go'],
         ];
 

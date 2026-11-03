@@ -1,4 +1,4 @@
-<?
+<?php
 {%~ if uri matches '{upload}' %}
 $file = new CURLFile('example.pdf', 'application/pdf', 'example.pdf');
 {%~ elseif method in ['post', 'put', 'patch'] and sample_data is not empty -%}

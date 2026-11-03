@@ -269,7 +269,11 @@ class Generator
 
         // Set used response and schema factories for this collection
         $usedResponseFactories = $this->getUsedResponseFactories($collection);
-        $usedSchemaFactories = $this->getUsedSchemaFactories($collection);
+        // Schemas no route refers to (e.g. webhook payloads) can still be published from the collection config
+        $usedSchemaFactories = array_merge(
+            $this->getUsedSchemaFactories($collection),
+            Arr::get($this->config, 'collections.'.$collection.'.schemas', [])
+        );
 
         $components = $this->componentsBuilder->build(
             $collection, 

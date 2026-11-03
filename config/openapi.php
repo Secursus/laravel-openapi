@@ -34,6 +34,11 @@ return [
                 // GoldSpecDigital\ObjectOrientedOAS\Objects\SecurityRequirement::create()->securityScheme('JWT'),
             ],
 
+            // Schema factories published even when no route refers to them (e.g. webhook payloads)
+            'schemas' => [
+                // App\OpenApi\Schemas\WebhookSchema::class,
+            ],
+
             // Non standard attributes used by code/doc generation tools can be added here
             'extensions' => [
                 // 'x-tagGroups' => [
