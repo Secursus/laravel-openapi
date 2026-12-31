@@ -30,7 +30,7 @@ class Operation
      *
      * @throws InvalidArgumentException
      */
-    public function __construct(string $id = null, array $tags = [], string $security = null, string $method = null, array $servers = null, ?array $requestSchema = null, ?array $responseSchema = null)
+    public function __construct(?string $id = null, array $tags = [], ?string $security = null, ?string $method = null, ?array $servers = null, ?array $requestSchema = null, ?array $responseSchema = null)
     {
         $this->id = $id;
         $this->tags = $tags;
