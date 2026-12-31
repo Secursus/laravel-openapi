@@ -31,10 +31,15 @@ class UserController extends Controller
      *
      * Creates new user or returns already existing user by email.
      */
-     #[OpenApi\Operation(security: 'BearerTokenSecurityScheme')]
+    #[OpenApi\Operation]
+    #[OpenApi\Security(enabled: true, scheme: 'BearerToken')]
     public function store(Request $request)
     {
         //
     }
 }
 ```
+
+To accept any one of several schemes, pass an array: `#[OpenApi\Security(enabled: true, scheme: ['BearerToken', 'BasicAuth'])]`.
+
+To turn off the root level security for an operation, use `#[OpenApi\Security(enabled: false)]`.

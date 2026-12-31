@@ -23,9 +23,8 @@ class SecurityBuilder
                     return [SecurityRequirement::create()->securityScheme($attribute->scheme)];
                 }
 
-                return null;
+                return [SecurityRequirement::create()->securityScheme(null)];
             })
-            ->filter()
             ->values()
             ->toArray();
     }
